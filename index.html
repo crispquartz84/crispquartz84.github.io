@@ -1,0 +1,1402 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美容院的特殊待服务_院线护理与肌肤管理_臻美官方视频平台</title>
+<meta name="description" content="臻美美容院官方网站，专注美容院的特殊待服务，原创高清视频记录院线护理、肌肤管理与社区创作者的真实故事，为用户提供专业、值得信赖的美容内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23b07cc6'/%3E%3Cstop offset='1' stop-color='%23e7c9d8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='26' r='9' fill='%23fff' opacity='.92'/%3E%3Cpath d='M14 54c2-11 10-16 18-16s16 5 18 16z' fill='%23fff' opacity='.92'/%3E%3C/svg%3E">
+<style>
+:root{
+  --plum:#6d4a7a;
+  --plum-deep:#3f2b4a;
+  --mauve:#a87bb5;
+  --blush:#f3e6ee;
+  --blush-soft:#faf4f8;
+  --lav:#ceb4da;
+  --ink:#2c2233;
+  --muted:#6f6278;
+  --line:#e6d9e9;
+  --white:#fff;
+  --shadow:0 14px 36px rgba(79,44,92,.13);
+  --shadow-soft:0 6px 18px rgba(79,44,92,.08);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--blush-soft);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{margin:0 0 .5em;line-height:1.32;font-weight:800;letter-spacing:.4px;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+:focus-visible{outline:3px solid var(--mauve);outline-offset:2px;}
+
+/* ---------- sticky header stack ---------- */
+.top-stack{
+  position:sticky;top:0;z-index:80;
+  box-shadow:0 4px 24px rgba(60,32,72,.10);
+}
+.notice-bar{
+  background:linear-gradient(100deg,var(--plum-deep),var(--plum) 55%,#8c5f9b);
+  color:#fdf6ff;
+  font-size:13.5px;
+  padding:9px 0;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.notice-tag{
+  background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.34);
+  border-radius:999px;
+  padding:2px 11px;
+  font-weight:700;
+  font-size:12px;
+  letter-spacing:1px;
+  white-space:nowrap;
+}
+.notice-bar p{margin:0;font-size:13.5px;}
+.notice-bar b{color:#ffd9f2;}
+
+.site-header{
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:22px;
+  padding:12px 0;
+}
+.brand{display:flex;align-items:center;gap:11px;flex-shrink:0;}
+.brand-mark{
+  width:44px;height:44px;border-radius:14px;
+  background:conic-gradient(from 210deg,#8d5f9e,#d9b6e2,#b07cc6,#8d5f9e);
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:19px;
+  box-shadow:var(--shadow-soft);
+}
+.brand-text strong{display:block;font-size:17px;letter-spacing:2px;}
+.brand-text span{display:block;font-size:11px;color:var(--muted);letter-spacing:1.6px;}
+nav.main-nav{margin-left:auto;}
+.nav-list{display:flex;gap:4px;align-items:center;}
+.nav-list a{
+  display:block;padding:8px 13px;border-radius:10px;
+  font-size:14.5px;font-weight:600;color:var(--plum-deep);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--blush);color:var(--plum);}
+.header-tools{display:flex;align-items:center;gap:10px;}
+.search-box{
+  display:flex;align-items:center;background:var(--blush);
+  border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px;
+  gap:6px;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;width:150px;
+  font-size:13.5px;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--plum);color:#fff;border-radius:999px;
+  padding:7px 15px;font-size:13px;font-weight:700;
+}
+.search-hint{
+  display:none;position:absolute;margin-top:8px;background:#fff;
+  border:1px solid var(--line);border-radius:12px;padding:10px 14px;
+  font-size:13px;color:var(--muted);box-shadow:var(--shadow);z-index:90;
+}
+.search-wrap{position:relative;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:8px 11px;font-size:16px;color:var(--plum-deep);
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:none;border-radius:999px;padding:12px 26px;font-weight:700;
+  font-size:14.5px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--plum);color:#fff;box-shadow:0 10px 22px rgba(109,74,122,.28);}
+.btn-primary:hover{background:var(--plum-deep);}
+.btn-ghost{background:#fff;color:var(--plum-deep);border:1.5px solid var(--lav);}
+.btn-ghost:hover{background:var(--blush);}
+.btn-sm{padding:7px 16px;font-size:13px;}
+
+/* anchor offset for sticky stack */
+section[id],div[id]{scroll-margin-top:118px;}
+
+/* ---------- hero ---------- */
+.hero{
+  padding:52px 0 64px;
+  background:
+    radial-gradient(900px 420px at 88% -8%, rgba(206,180,218,.55), transparent 70%),
+    radial-gradient(700px 380px at 6% 110%, rgba(243,230,238,.9), transparent 70%),
+    #fdf9fc;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:6fr 4fr;gap:52px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:6px 16px;font-size:12.5px;font-weight:700;color:var(--plum);
+  letter-spacing:1.4px;box-shadow:var(--shadow-soft);
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--mauve);}
+.hero h1{
+  font-size:clamp(30px,4.2vw,50px);
+  line-height:1.22;margin:20px 0 16px;color:var(--plum-deep);
+  letter-spacing:1px;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,var(--plum),#b57fc8);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{font-size:16.5px;color:#54445f;max-width:34em;margin-bottom:24px;}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+  max-width:520px;
+}
+.stat-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;box-shadow:var(--shadow-soft);
+}
+.stat-card .num{font-size:24px;font-weight:800;color:var(--plum);line-height:1.1;}
+.stat-card .num small{font-size:13px;font-weight:700;color:var(--mauve);}
+.stat-card .lbl{font-size:12.5px;color:var(--muted);margin-top:3px;}
+.hero-art{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow);border:6px solid #fff;
+  background:#f6ecf4;
+}
+.hero-art img{width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;right:16px;
+  background:rgba(63,43,74,.82);backdrop-filter:blur(6px);
+  color:#fdf6ff;border-radius:14px;padding:13px 16px;
+}
+.hero-badge strong{display:block;font-size:14.5px;margin-bottom:2px;}
+.hero-badge span{font-size:12.5px;color:#e5d3ee;}
+.hero-float{
+  position:absolute;top:16px;right:16px;background:#fff;color:var(--plum-deep);
+  border-radius:999px;padding:6px 14px;font-size:12px;font-weight:800;
+  box-shadow:var(--shadow-soft);letter-spacing:1px;
+}
+
+/* ---------- general section ---------- */
+.section{padding:66px 0;}
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{margin-bottom:36px;max-width:760px;}
+.kicker{
+  display:inline-block;font-size:12px;font-weight:800;letter-spacing:2.4px;
+  color:var(--mauve);margin-bottom:10px;
+}
+.section-head h2{
+  font-size:clamp(24px,3vw,34px);color:var(--plum-deep);
+}
+.section-head h2::after{
+  content:"";display:block;width:58px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--mauve),var(--blush));
+  margin-top:14px;
+}
+.section-head p{color:var(--muted);font-size:15.5px;margin-top:14px;}
+.layout-note{color:var(--muted);font-size:14.5px;}
+
+/* ---------- focus / featured ---------- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px;align-items:start;}
+.focus-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-soft);
+}
+.focus-main .cover{position:relative;}
+.focus-main .cover img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.play-pill{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.9);
+  display:grid;place-items:center;box-shadow:0 10px 26px rgba(60,32,72,.28);
+}
+.play-pill::after{
+  content:"";margin-left:4px;
+  border-style:solid;border-width:11px 0 11px 18px;
+  border-color:transparent transparent transparent var(--plum);
+}
+.focus-body{padding:24px 26px 26px;}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;}
+.tag{
+  font-size:12px;font-weight:700;color:var(--plum);
+  background:var(--blush);border:1px solid var(--line);
+  border-radius:999px;padding:3px 11px;
+}
+.focus-body h3{font-size:22px;color:var(--plum-deep);margin-bottom:8px;}
+.focus-body p{color:#5b4c66;font-size:14.5px;}
+.meta-row{
+  display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--muted);
+  margin:14px 0 18px;
+}
+.meta-row b{color:var(--plum-deep);}
+.act-row{display:flex;flex-wrap:wrap;gap:10px;}
+.act{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:7px 15px;font-size:13px;font-weight:700;color:var(--plum-deep);
+  transition:background .18s,border-color .18s,transform .18s;
+}
+.act:hover{background:var(--blush);border-color:var(--lav);transform:translateY(-1px);}
+.act.on{background:var(--plum);color:#fff;border-color:var(--plum);}
+
+.focus-side{display:flex;flex-direction:column;gap:16px;}
+.mini-item{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:15px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:12px;box-shadow:var(--shadow-soft);
+  transition:transform .2s,box-shadow .2s;
+}
+.mini-item:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.mini-item img{width:96px;height:72px;object-fit:cover;border-radius:10px;}
+.mini-item h4{font-size:15px;margin:0 0 4px;color:var(--plum-deep);}
+.mini-item p{font-size:12.5px;color:var(--muted);margin:0;line-height:1.6;}
+.mini-item .mini-meta{font-size:11.5px;color:var(--mauve);font-weight:700;margin-top:5px;}
+
+/* ---------- video list ---------- */
+.video-list{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-soft);}
+.video-row{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;
+  gap:20px;padding:22px 26px;border-bottom:1px solid var(--line);
+  transition:background .18s;
+}
+.video-row:last-child{border-bottom:none;}
+.video-row:hover{background:var(--blush-soft);}
+.video-row h4{font-size:17.5px;margin-bottom:6px;color:var(--plum-deep);}
+.video-row p{font-size:14px;color:#5b4c66;margin-bottom:9px;max-width:62em;}
+.row-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);}
+.row-meta b{color:var(--plum);}
+.row-side{display:flex;flex-direction:column;gap:8px;align-items:flex-end;justify-content:center;min-width:112px;}
+
+/* ---------- topic / special ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow-soft);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.topic-status{
+  display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:800;
+  letter-spacing:1px;color:#fff;background:linear-gradient(90deg,var(--plum),var(--mauve));
+  border-radius:999px;padding:3px 12px;margin-bottom:12px;
+}
+.topic-card h3{font-size:18.5px;color:var(--plum-deep);}
+.topic-card > p{font-size:14px;color:var(--muted);}
+.topic-items{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);}
+.topic-items li{
+  display:flex;gap:9px;align-items:flex-start;font-size:13.5px;
+  color:#4f405a;padding:7px 0;
+}
+.topic-items li::before{
+  content:"";flex:none;width:7px;height:7px;border-radius:50%;
+  background:var(--lav);margin-top:8px;
+}
+.topic-card.feature{background:linear-gradient(160deg,#fff,var(--blush));}
+.topic-card.feature img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:16px;}
+
+/* ---------- makers ---------- */
+.maker-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;}
+.maker-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+  box-shadow:var(--shadow-soft);transition:transform .2s,box-shadow .2s;
+}
+.maker-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.avatar{
+  width:64px;height:64px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-weight:800;font-size:22px;letter-spacing:1px;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.6);
+}
+.maker-card h3{font-size:17px;margin-bottom:3px;}
+.maker-field{font-size:12.5px;color:var(--mauve);font-weight:700;margin-bottom:8px;}
+.maker-card p{font-size:13.5px;color:#5b4c66;margin-bottom:10px;}
+.maker-nums{display:flex;gap:16px;font-size:12.5px;color:var(--muted);}
+.maker-nums b{color:var(--plum-deep);}
+.maker-more{
+  margin-top:10px;font-size:12.5px;font-weight:700;color:var(--plum);
+  background:none;border:none;padding:0;text-decoration:underline;
+  text-underline-offset:4px;
+}
+
+/* ---------- review / comments ---------- */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;}
+.review-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow-soft);position:relative;
+}
+.review-card.quote{
+  background:linear-gradient(150deg,#fff, #faf1f8);
+  border-left:5px solid var(--mauve);
+}
+.stars{color:#c98dc0;font-size:14px;letter-spacing:3px;margin-bottom:8px;}
+.review-card p{font-size:14px;color:#4f405a;margin-bottom:14px;}
+.review-who{display:flex;align-items:center;gap:10px;}
+.review-who .dot{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-size:13px;font-weight:800;
+}
+.review-who span{font-size:13px;font-weight:700;color:var(--plum-deep);display:block;}
+.review-who em{font-size:11.5px;color:var(--muted);font-style:normal;}
+
+/* ---------- faq ---------- */
+.faq-wrap{max-width:900px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:16px 22px;margin-bottom:12px;box-shadow:var(--shadow-soft);
+}
+details summary{
+  cursor:pointer;font-weight:800;color:var(--plum-deep);font-size:15.5px;
+  list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{
+  content:"+";font-size:22px;color:var(--mauve);line-height:1;font-weight:400;
+  transition:transform .2s;
+}
+details[open] summary::after{transform:rotate(45deg);}
+details p{font-size:14px;color:#5b4c66;margin:12px 0 2px;}
+
+/* ---------- news / partners ---------- */
+.split-2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:start;}
+.news-list{display:flex;flex-direction:column;gap:0;}
+.news-item{
+  display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line);
+}
+.news-item:last-child{border-bottom:none;}
+.news-date{
+  flex:none;width:78px;font-size:12.5px;font-weight:800;color:var(--mauve);
+  letter-spacing:.6px;
+}
+.news-item h4{font-size:15px;margin-bottom:3px;color:var(--plum-deep);}
+.news-item p{font-size:13px;color:var(--muted);margin:0;}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:16px;font-size:13.5px;font-weight:700;color:var(--plum-deep);
+  display:flex;align-items:center;gap:10px;box-shadow:var(--shadow-soft);
+}
+.partner::before{
+  content:"";width:10px;height:10px;border-radius:3px;flex:none;
+  background:linear-gradient(135deg,var(--mauve),var(--blush));
+}
+
+/* ---------- keyword analysis ---------- */
+.analysis{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow-soft);}
+.analysis h2{font-size:clamp(22px,2.6vw,30px);color:var(--plum-deep);}
+.analysis h3{font-size:18px;color:var(--plum);margin-top:30px;}
+.analysis p{font-size:15px;color:#4c3e57;}
+.analysis .lead-note{
+  border-left:4px solid var(--lav);background:var(--blush-soft);
+  padding:14px 20px;border-radius:0 12px 12px 0;font-size:14px;color:#54445f;
+}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:
+    radial-gradient(600px 260px at 15% 20%, rgba(206,180,218,.5), transparent 70%),
+    linear-gradient(120deg,var(--plum-deep),var(--plum) 60%,#8c5f9b);
+  color:#fdf6ff;border-radius:26px;padding:44px;margin:0 auto;
+  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+  gap:30px;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(22px,2.6vw,30px);}
+.cta-band p{color:#eadcf0;font-size:14.5px;margin-bottom:0;}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;}
+.cta-actions .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.cta-actions .btn-ghost:hover{background:rgba(255,255,255,.14);}
+.cta-actions .btn-primary{background:#fff;color:var(--plum-deep);box-shadow:none;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:var(--plum-deep);color:#d9c8e2;margin-top:70px;padding:54px 0 26px;
+}
+.footer-grid{
+  display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));
+  gap:34px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.14);
+}
+.site-footer h4{color:#fff;font-size:15px;margin-bottom:14px;letter-spacing:1px;}
+.site-footer p{font-size:13.5px;color:#c6b1d2;line-height:1.9;}
+.site-footer li{font-size:13.5px;margin-bottom:8px;color:#c6b1d2;}
+.site-footer li a:hover{color:#fff;}
+.footer-brand{display:flex;align-items:center;gap:11px;margin-bottom:14px;}
+.footer-brand .brand-mark{width:40px;height:40px;font-size:17px;}
+.footer-brand strong{color:#fff;font-size:16px;letter-spacing:2px;}
+.footer-bottom{
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding-top:22px;font-size:12.5px;color:#a993b8;
+}
+
+/* ---------- toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--plum-deep);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:13.5px;font-weight:700;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(44,34,51,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:200;padding:22px;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;padding:30px;max-width:520px;width:100%;
+  box-shadow:var(--shadow);position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:20px;color:var(--plum-deep);margin-bottom:8px;}
+.modal p{font-size:14px;color:#5b4c66;}
+.modal-close{
+  position:absolute;right:16px;top:14px;border:none;background:var(--blush);
+  width:32px;height:32px;border-radius:50%;font-size:16px;color:var(--plum-deep);
+  line-height:1;
+}
+.modal .field{margin-top:14px;}
+.modal .field label{display:block;font-size:13px;font-weight:700;color:var(--plum-deep);margin-bottom:6px;}
+.modal .field input,.modal .field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 13px;
+  font-size:14px;font-family:inherit;color:var(--ink);background:var(--blush-soft);
+}
+.modal .field textarea{min-height:92px;resize:vertical;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--plum);color:#fff;font-size:18px;
+  box-shadow:var(--shadow);display:none;place-items:center;z-index:150;
+}
+.to-top.show{display:grid;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:34px;}
+  .hero-art img{aspect-ratio:16/10;}
+  .focus-grid{grid-template-columns:1fr;}
+  .split-2{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;padding:32px;}
+  .cta-actions{justify-content:flex-start;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:820px){
+  .header-inner{flex-wrap:wrap;gap:12px;}
+  .nav-toggle{display:block;margin-left:auto;order:3;}
+  nav.main-nav{
+    order:4;width:100%;display:none;
+  }
+  nav.main-nav.open{display:block;}
+  .nav-list{flex-direction:column;align-items:stretch;gap:2px;padding:8px 0;}
+  .nav-list a{padding:11px 14px;background:var(--blush-soft);}
+  .header-tools{order:2;margin-left:auto;}
+  .search-box input{width:110px;}
+  .header-tools .btn{display:none;}
+  section[id],div[id]{scroll-margin-top:150px;}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px;}
+  .section{padding:48px 0;}
+  .hero{padding:36px 0 44px;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .video-row{grid-template-columns:1fr;padding:18px 18px;}
+  .row-side{flex-direction:row;align-items:center;justify-content:flex-start;}
+  .maker-card{grid-template-columns:52px minmax(0,1fr);}
+  .avatar{width:52px;height:52px;font-size:18px;}
+  .partner-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .analysis{padding:22px 18px;}
+  .hero-actions .btn{flex:1 1 46%;}
+  .search-box input{width:88px;}
+  .notice-bar .wrap{gap:6px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ S1 公告条 + 页头（吸顶） ============ -->
+<div class="top-stack">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <p>新增 <b>「冬日屏障修护」</b> 院线特辑 3 集，并上线 <b>“美容院的特殊待服务”</b> 创作挑战，投稿通道开放至 12 月 20 日；本周五晚 8 点直播拆解面部拨筋手法。</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="臻美视频首页">
+        <span class="brand-mark" aria-hidden="true">臻</span>
+        <span class="brand-text">
+          <strong>臻美·ZHENMEI</strong>
+          <span>院线品牌视频官网</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul class="nav-list">
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#makers">创作者</a></li>
+          <li><a href="#reviews">口碑评价</a></li>
+          <li><a href="#insight">关键词解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-wrap">
+          <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+            <input type="search" id="searchInput" placeholder="搜索护理/手法/专题" aria-label="搜索关键词">
+            <button type="submit">搜索</button>
+          </form>
+          <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+        </div>
+        <button class="btn btn-primary btn-sm" type="button" data-modal="submitModal">投稿入口</button>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- ============ S2 品牌首屏（6:4 大幅图文） ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">官方网站 · 院线品牌 · 原创高清</span>
+      <h1>美容院的特殊待服务</h1>
+      <p class="hero-lead">
+        作为深耕美容院线十余年的品牌视频平台，臻美把「美容院的特殊待服务」拍成可被反复观看的精品内容：从面部拨筋、深层清洁到情绪安抚式的接待流程，我们用专业镜头记录每一次被认真对待的护理时刻，也为创作者与企业提供值得信赖的内容生态。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#videos">观看精品视频</a>
+        <a class="btn btn-ghost" href="#makers">认识创作者</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="num" data-count="1860">1860<small>+</small></div>
+          <div class="lbl">原创院线视频</div>
+        </div>
+        <div class="stat-card">
+          <div class="num" data-count="42">42<small>万</small></div>
+          <div class="lbl">社区活跃用户</div>
+        </div>
+        <div class="stat-card">
+          <div class="num" data-count="98">98<small>%</small></div>
+          <div class="lbl">用户口碑好评率</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 720'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f6e9f2'/%3E%3Cstop offset='1' stop-color='%23e5cde6'/%3E%3C/linearGradient%3E%3ClinearGradient id='robe' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23c79ed1'/%3E%3Cstop offset='1' stop-color='%23945aa6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='720' fill='url(%23bg)'/%3E%3Ccircle cx='480' cy='130' r='90' fill='%23ffffff' opacity='.55'/%3E%3Ccircle cx='110' cy='600' r='120' fill='%23ffffff' opacity='.4'/%3E%3Crect x='70' y='210' width='460' height='300' rx='34' fill='%23fff' opacity='.55'/%3E%3Cpath d='M300 260c-52 0-92 40-92 90v150h184V350c0-50-40-90-92-90z' fill='url(%23robe)' opacity='.9'/%3E%3Ccircle cx='300' cy='200' r='64' fill='%23f3d9e8'/%3E%3Cpath d='M262 176c14-26 62-26 76 0' stroke='%23945aa6' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3Crect x='120' y='520' width='360' height='20' rx='10' fill='%23945aa6' opacity='.25'/%3E%3Cpath d='M150 560h300M180 596h240' stroke='%23b98fc4' stroke-width='10' stroke-linecap='round' opacity='.5'/%3E%3Ccircle cx='480' cy='300' r='12' fill='%23c79ed1'/%3E%3Ccircle cx='430' cy='250' r='7' fill='%23c79ed1' opacity='.7'/%3E%3C/svg%3E" width="600" height="720" alt="美容院护理室内顾客接受面部护理的柔和场景插画">
+      <span class="hero-float">4K 高清</span>
+      <div class="hero-badge">
+        <strong>本周主推 · 冬日屏障修护特辑</strong>
+        <span>记录一次 90 分钟的院线深度护理与情绪安抚式接待</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ M15 + 企业简介与关键词解析（不少于800字） ============ -->
+<section class="section" id="insight">
+  <div class="wrap">
+    <div class="analysis">
+      <span class="kicker">企业简介与关键词解析</span>
+      <h2>读懂「美容院的特殊待服务」：一家院线品牌的内容方法论</h2>
+      <p class="lead-note">臻美官方网站持续运营的内容核心，是把美容院里那些容易被忽略的“特殊待服务”拆成可理解、可复现、可讨论的步骤，让用户在日常决策中有据可依，也让行业看到服务细节里的专业与温度。</p>
+
+      <h3>从企业简介说起：我们如何理解院线服务</h3>
+      <p>臻美创立于院线护理需求快速分化的阶段，团队最初只是三位护理师和一台摄像机。到今天，臻美已经成长为集内容制作、创作者社区、品牌服务与线下体验于一体的美容院线品牌。官网上的每一支视频，都来自真实门店、真实护理流程与真实顾客反馈，我们不做摆拍式演示，也不给效果承诺，只把过程拍清楚、把原理讲明白。作为行业领先的原创内容平台，我们坚持高清拍摄、专业解说与正版素材，为创作者提供稳定的创作环境，也为企业搭建可持续的品牌内容生态。我们相信，值得信赖的口碑不是一次投放换来的，而是长期、透明、细致的记录累积出来的。</p>
+
+      <h3>「美容院的特殊待服务」到底特殊在哪里</h3>
+      <p>很多人第一次听到这个说法，会把它理解成按摩加钟或额外项目，但在臻美的内容体系里，“特殊待服务”指的是一整套围绕个体差异展开的接待与护理安排。它可能是一杯温度刚好的花草茶，是护理前十五分钟的一对一肤况沟通，是为了避开顾客敏感区而临时更换的毛巾材质，也可能是护理结束后护理师手写的一张注意事项卡。我们在视频里把这些环节拆成三个层次：第一层是环境与仪式，包括灯光、香氛、音乐、更衣动线；第二层是手法与产品，包括清洁力度、按压节奏、敷膜时长与修护搭配；第三层是情绪与陪伴，包括顾客紧张时的安抚话术、对隐私边界的尊重、以及护理后跟进回访。这三个层次共同构成了“待”的方式，也决定了顾客离店时的真实感受。</p>
+      <p>在拍摄手法上，我们尽量使用固定机位与近距离特写，保留护理师的手部动作与呼吸节奏，让观众能看见力度变化和皮肤反馈。内容审核上，任何涉及医疗功效的表述都会被替换为护理观察记录，避免误导。也正因为这种克制，臻美的视频在社区里常被当作护理前的参考材料，而非冲动消费的诱因。</p>
+
+      <h3>创作者生态与社区共识</h3>
+      <p>臻美社区目前聚合了护理师、皮肤管理师、影像创作者与普通用户四类创作者。护理师负责专业拆解，影像创作者负责镜头与叙事，普通用户则以真实体验补充视角。我们为创作者提供统一的拍摄规范与素材库，也开放选题共创与投票，让内容方向由社区共同决定。比如最近一次投票中，“美容院的特殊待服务”以高票成为冬季主选题，随后陆续产出了面部拨筋、肩颈舒缓、敏感肌护理、术后陪伴等不同角度的视频。对品牌而言，这是一种用户至上的内容机制；对创作者而言，这是一个包容多元、鼓励真实表达的成长空间。</p>
+      <p>我们始终认为，美容院的核心竞争力不只是设备与产品，而是服务者能否看见每一个具体的人。臻美愿意把这种看见拍下来、传出去，让它成为行业里可被学习、可被讨论的公共经验。这也是我们持续运营官网与视频社区的意义：用真实、温暖、有力量的记录，陪伴每一位用户在护理这件事上做出更从容的选择。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 主内容入口：重点大图 + 文字列表 ============ -->
+<section class="section alt" id="videos">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">精品视频 · 本期焦点</span>
+      <h2>美容院的特殊待服务，一次看完整流程</h2>
+      <p>我们选取了本期社区热度最高的护理记录与手法拆解，用一幅重点大图搭配文字条目，方便你在通勤路上快速了解一支视频值不值得看。</p>
+    </div>
+
+    <div class="focus-grid">
+      <!-- 重点大图 -->
+      <article class="focus-main">
+        <div class="cover">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f7ecf6'/%3E%3Cstop offset='1' stop-color='%23ddc2e2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a)'/%3E%3Crect x='60' y='70' width='300' height='300' rx='26' fill='%23ffffff' opacity='.65'/%3E%3Cpath d='M150 300c0-70 45-120 110-120s110 50 110 120' fill='%23b98fc4' opacity='.55'/%3E%3Ccircle cx='260' cy='160' r='48' fill='%23f0d6e6'/%3E%3Cpath d='M420 120h300M420 170h240M420 220h300M420 270h200' stroke='%23a87bb5' stroke-width='12' stroke-linecap='round' opacity='.55'/%3E%3Crect x='420' y='310' width='140' height='44' rx='22' fill='%236d4a7a'/%3E%3Crect x='580' y='310' width='120' height='44' rx='22' fill='%23e9d6ec'/%3E%3Ccircle cx='650' cy='150' r='40' fill='%23ffffff' opacity='.7'/%3E%3C/svg%3E" width="800" height="450" alt="护理师为顾客进行面部拨筋护理的重点视频封面">
+          <span class="play-pill" aria-hidden="true"></span>
+        </div>
+        <div class="focus-body">
+          <div class="tag-row">
+            <span class="tag">院线护理</span>
+            <span class="tag">面部拨筋</span>
+            <span class="tag">特殊待服务</span>
+            <span class="tag">高清原创</span>
+          </div>
+          <h3>90 分钟全记录：美容院的特殊待服务，从一杯茶开始</h3>
+          <p>本片完整跟拍一次冬季屏障修护护理。护理师先以十五分钟做肤况沟通，随后进行温感清洁、面部拨筋与修护敷膜，并在结束后手写注意事项卡。镜头刻意保留了大量等待间隙，让你看见“待”的时间如何被安排。</p>
+          <div class="meta-row">
+            <span>创作者 <b>温梨护理手记</b></span>
+            <span>播放 <b>12.6 万</b></span>
+            <span>点赞 <b>9,420</b></span>
+            <span>收藏 <b>3,180</b></span>
+          </div>
+          <div class="act-row">
+            <button class="act" type="button" data-like>👍 点赞 <span data-like-count>9420</span></button>
+            <button class="act" type="button" data-fav>♡ 收藏</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+            <button class="act" type="button" data-modal="shareModal">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 文字列表 -->
+      <div class="focus-side">
+        <article class="mini-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'%3E%3Crect width='240' height='180' fill='%23eedcf0'/%3E%3Ccircle cx='70' cy='70' r='34' fill='%23b98fc4'/%3E%3Cpath d='M40 150c10-40 50-52 70-40s56 18 66 40z' fill='%23945aa6' opacity='.7'/%3E%3Crect x='150' y='40' width='60' height='90' rx='10' fill='%23ffffff' opacity='.75'/%3E%3C/svg%3E" width="240" height="180" alt="肩颈舒缓护理手法演示的缩略图">
+          <div>
+            <h4>肩颈舒缓的七个细节，护理师的“特殊待”藏在力度里</h4>
+            <p>护理师阿棠示范如何用前臂代替指压，避免顾客紧张性耸肩。</p>
+            <div class="mini-meta">教程干货 · 播放 8.3 万</div>
+          </div>
+        </article>
+        <article class="mini-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'%3E%3Crect width='240' height='180' fill='%23f6efe0'/%3E%3Crect x='40' y='50' width='70' height='80' rx='8' fill='%23d9a95f' opacity='.8'/%3E%3Crect x='130' y='70' width='70' height='60' rx='8' fill='%23b07cc6' opacity='.75'/%3E%3Cpath d='M60 145h120' stroke='%23945aa6' stroke-width='9' stroke-linecap='round' opacity='.5'/%3E%3Ccircle cx='180' cy='50' r='20' fill='%23ffffff' opacity='.7'/%3E%3C/svg%3E" width="240" height="180" alt="敏感肌护理产品搭配展示缩略图">
+          <div>
+            <h4>敏感肌的护理前沟通，问对比问多更重要</h4>
+            <p>一段真实沟通录音加可视化解说，讲清接待环节的边界感。</p>
+            <div class="mini-meta">经验分享 · 播放 6.7 万</div>
+          </div>
+        </article>
+        <article class="mini-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'%3E%3Crect width='240' height='180' fill='%23e3edf2'/%3E%3Cpath d='M30 140L80 80l40 30 50-60 40 40' stroke='%236d8fa8' stroke-width='10' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='190' cy='150' r='16' fill='%23b0c8d8'/%3E%3C/svg%3E" width="240" height="180" alt="护理后回访数据曲线插画缩略图">
+          <div>
+            <h4>护理后的 48 小时回访，到底该问什么</h4>
+            <p>品牌客服与护理师对谈，拆解回访话术与记录表。</p>
+            <div class="mini-meta">行业观察 · 播放 5.1 万</div>
+          </div>
+        </article>
+        <article class="mini-item">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'%3E%3Crect width='240' height='180' fill='%23f0e4ec'/%3E%3Ccircle cx='120' cy='80' r='44' fill='%23ffffff' opacity='.8'/%3E%3Cpath d='M96 80l16 16 30-34' stroke='%23945aa6' stroke-width='10' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M40 150h160' stroke='%23b98fc4' stroke-width='9' stroke-linecap='round' opacity='.6'/%3E%3C/svg%3E" width="240" height="180" alt="护理注意事项手写卡插画缩略图">
+          <div>
+            <h4>一张手写注意事项卡，为什么能留下顾客</h4>
+            <p>从服务细节看复购，镜头记录卡片从书写到交到顾客手中。</p>
+            <div class="mini-meta">品牌故事 · 播放 4.8 万</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ M3 热门视频流（文字列表为主，4-6项） ============ -->
+<section class="section" id="hot">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">社区热门 · 持续更新</span>
+      <h2>美容院特殊待服务相关视频，社区正在讨论</h2>
+      <p>以下条目按社区热度与收藏量综合排序，包含护理流程、沟通技巧与创作幕后。点开可查看完整信息，收藏后会同步到你的个人灵感夹。</p>
+    </div>
+
+    <div class="video-list">
+      <article class="video-row">
+        <div>
+          <h4>护理前的十分钟沟通，决定了整场体验的走向</h4>
+          <p>护理师小满用三段真实对话示范如何询问作息、用药与过敏史，同时避免让顾客感到被审问。视频附沟通清单，可直接下载。</p>
+          <div class="row-meta"><span>日常记录</span><span>创作者 <b>小满的护理台</b></span><span>播放 <b>9.9 万</b></span><span>点赞 <b>7,860</b></span></div>
+        </div>
+        <div class="row-side">
+          <button class="act" type="button" data-like>👍 赞</button>
+          <button class="act" type="button" data-fav>♡ 收藏</button>
+        </div>
+      </article>
+      <article class="video-row">
+        <div>
+          <h4>面部拨筋的手部轨迹，慢放三倍才看得清</h4>
+          <p>使用微距镜头拍摄护理师指关节与下颌线的接触点，配合语音解说力度分级，帮助新手判断“按到位”和“按过头”的区别。</p>
+          <div class="row-meta"><span>教程干货</span><span>创作者 <b>阿棠手法实验室</b></span><span>播放 <b>8.6 万</b></span><span>点赞 <b>6,340</b></span></div>
+        </div>
+        <div class="row-side">
+          <button class="act" type="button" data-like>👍 赞</button>
+          <button class="act" type="button" data-fav>♡ 收藏</button>
+        </div>
+      </article>
+      <article class="video-row">
+        <div>
+          <h4>敏感肌顾客的护理室准备：更换毛巾与香氛撤除</h4>
+          <p>拍摄一间护理室为敏感肌顾客临时调整的全过程，包括通风时长、床品更换与灯光调暗，评论区很多同行表示“这些细节真该标准化”。</p>
+          <div class="row-meta"><span>创作幕后</span><span>创作者 <b>晚风院线影像</b></span><span>播放 <b>7.2 万</b></span><span>点赞 <b>5,190</b></span></div>
+        </div>
+        <div class="row-side">
+          <button class="act" type="button" data-like>👍 赞</button>
+          <button class="act" type="button" data-fav>♡ 收藏</button>
+        </div>
+      </article>
+      <article class="video-row">
+        <div>
+          <h4>顾客哭了的那场护理：情绪陪伴的边界在哪里</h4>
+          <p>以第一视角记录一次护理中的情绪波动，护理师分享了暂停护理、递纸巾与保持安静的选择。视频刻意隐去面部，只保留声音与手部动作。</p>
+          <div class="row-meta"><span>情感故事</span><span>创作者 <b>青栀</b></span><span>播放 <b>6.4 万</b></span><span>点赞 <b>4,780</b></span></div>
+        </div>
+        <div class="row-side">
+          <button class="act" type="button" data-like>👍 赞</button>
+          <button class="act" type="button" data-fav>♡ 收藏</button>
+        </div>
+      </article>
+      <article class="video-row">
+        <div>
+          <h4>从门店到镜头：一支护理视频的完整生产流程</h4>
+          <p>编导与护理师共同出镜，讲清脚本、机位、补光与隐私授权四件事，想拍门店视频的同行可以直接照做。</p>
+          <div class="row-meta"><span>创作幕后</span><span>创作者 <b>臻美内容部</b></span><span>播放 <b>5.8 万</b></span><span>点赞 <b>4,050</b></span></div>
+        </div>
+        <div class="row-side">
+          <button class="act" type="button" data-like>👍 赞</button>
+          <button class="act" type="button" data-fav>♡ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 专题/企划 ============ -->
+<section class="section alt" id="topics">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">专题企划 · 官方发布</span>
+      <h2>三个长期专题，记录美容院里的特殊待服务</h2>
+      <p>专题由臻美编辑部与社区创作者共同维护，每期更新三条内容，状态开放可追踪。你可以在评论区投票决定下期选题。</p>
+    </div>
+
+    <div class="topic-grid">
+      <article class="topic-card feature">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='t1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e9d4ec'/%3E%3Cstop offset='1' stop-color='%23f7eef6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23t1)'/%3E%3Cpath d='M80 300c0-90 60-150 140-150s140 60 140 150' fill='%23b98fc4' opacity='.45'/%3E%3Ccircle cx='220' cy='110' r='46' fill='%23fff' opacity='.8'/%3E%3Crect x='400' y='80' width='170' height='24' rx='12' fill='%23945aa6' opacity='.6'/%3E%3Crect x='400' y='126' width='130' height='24' rx='12' fill='%23c9a3d4' opacity='.6'/%3E%3Crect x='400' y='172' width='170' height='24' rx='12' fill='%23c9a3d4' opacity='.4'/%3E%3Crect x='400' y='240' width='100' height='44' rx='22' fill='%236d4a7a'/%3E%3C/svg%3E" width="640" height="360" alt="冬日屏障修护专题的柔和护理场景插画">
+        <span class="topic-status">更新中 · 第 3 期</span>
+        <h3>冬日屏障修护计划</h3>
+        <p>围绕干燥、泛红与屏障脆弱人群，记录从接待评估到修护敷膜的全流程，强调温和与耐心。</p>
+        <ul class="topic-items">
+          <li>换季护理前的肤况记录表怎么填</li>
+          <li>修护敷膜的时长与温度控制</li>
+          <li>护理后三天的居家配合建议</li>
+        </ul>
+      </article>
+
+      <article class="topic-card">
+        <span class="topic-status">长期征集 · 可投稿</span>
+        <h3>指尖上的专业：手法拆解企划</h3>
+        <p>把护理师手上的经验变成可学习的语言，每一期由一位创作者主导拆解，欢迎护理师报名参与拍摄。</p>
+        <ul class="topic-items">
+          <li>下颌线提拉的三个接触点</li>
+          <li>眼周护理如何避开压迫感</li>
+          <li>肩颈舒缓的前臂替代法</li>
+        </ul>
+      </article>
+
+      <article class="topic-card">
+        <span class="topic-status">已完结 · 可回看</span>
+        <h3>被认真对待的一小时</h3>
+        <p>三集短纪录片，分别记录学生、夜班护士与新手妈妈在美容院里度过的护理时光，讨论服务与陪伴的关系。</p>
+        <ul class="topic-items">
+          <li>第一集：考试周之后的放松护理</li>
+          <li>第二集：下夜班后的肩颈修复</li>
+          <li>第三集：新手妈妈的两小时独处</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 创作者矩阵（双列简介） ============ -->
+<section class="section" id="makers">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">创作者矩阵 · 专业陪伴</span>
+      <h2>记录美容院特殊待服务的六位创作者</h2>
+      <p>他们中有护理师、皮肤管理师，也有专注影像叙事的编导。每位创作者都经过实名与专业资质核验，内容由平台与社区共同监督。</p>
+    </div>
+
+    <div class="maker-grid">
+      <article class="maker-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#a87bb5,#6d4a7a)">温</div>
+        <div>
+          <h3>温梨护理手记</h3>
+          <div class="maker-field">院线护理 · 手法拆解</div>
+          <p>八年院线护理经验，擅长把复杂手法讲成可跟练的步骤。视频风格安静克制，喜欢保留护理中的等待时间，认为“慢”本身就是服务的一部分。</p>
+          <div class="maker-nums"><span>作品 <b>126</b></span><span>粉丝 <b>8.4 万</b></span></div>
+          <button class="maker-more" type="button" data-modal="authorModal" data-author="温梨护理手记">查看作者简介</button>
+        </div>
+      </article>
+
+      <article class="maker-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#d9a95f,#b07cc6)">棠</div>
+        <div>
+          <h3>阿棠手法实验室</h3>
+          <div class="maker-field">面部拨筋 · 教程干货</div>
+          <p>专注面部拨筋与轮廓护理的手法研究，习惯用微距镜头记录接触点。她相信专业不是神秘化，而是把每一个动作讲清楚，让顾客有知情选择权。</p>
+          <div class="maker-nums"><span>作品 <b>98</b></span><span>粉丝 <b>6.2 万</b></span></div>
+          <button class="maker-more" type="button" data-modal="authorModal" data-author="阿棠手法实验室">查看作者简介</button>
+        </div>
+      </article>
+
+      <article class="maker-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#6d8fa8,#945aa6)">满</div>
+        <div>
+          <h3>小满的护理台</h3>
+          <div class="maker-field">沟通技巧 · 接待流程</div>
+          <p>门店店长出身，最关注护理前那十分钟的沟通。她的视频常以真实对话开场，强调边界感与尊重，被不少同行当作新人培训的参考材料。</p>
+          <div class="maker-nums"><span>作品 <b>74</b></span><span>粉丝 <b>5.1 万</b></span></div>
+          <button class="maker-more" type="button" data-modal="authorModal" data-author="小满的护理台">查看作者简介</button>
+        </div>
+      </article>
+
+      <article class="maker-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#c98dc0,#7d5a8e)">栀</div>
+        <div>
+          <h3>青栀</h3>
+          <div class="maker-field">情感故事 · 治愈影像</div>
+          <p>影像创作者，长期关注服务行业中的情绪瞬间。她的镜头很少对准产品，更多记录人的表情与停顿，希望通过温和的叙事让护理被理解为一种陪伴。</p>
+          <div class="maker-nums"><span>作品 <b>61</b></span><span>粉丝 <b>4.7 万</b></span></div>
+          <button class="maker-more" type="button" data-modal="authorModal" data-author="青栀">查看作者简介</button>
+        </div>
+      </article>
+
+      <article class="maker-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#8c5f9b,#d9b6e2)">越</div>
+        <div>
+          <h3>晚风院线影像</h3>
+          <div class="maker-field">创作幕后 · 门店纪实</div>
+          <p>三人小团队，专注门店纪实与护理室环境记录。擅长自然光与低照度拍摄，作品常被用于品牌内容展示，也承接社区创作者的拍摄共创。</p>
+          <div class="maker-nums"><span>作品 <b>53</b></span><span>粉丝 <b>3.9 万</b></span></div>
+          <button class="maker-more" type="button" data-modal="authorModal" data-author="晚风院线影像">查看作者简介</button>
+        </div>
+      </article>
+
+      <article class="maker-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#a87bb5,#c98dc0)">臻</div>
+        <div>
+          <h3>臻美内容部</h3>
+          <div class="maker-field">官方发布 · 行业观察</div>
+          <p>臻美官方网站的官方创作账号，负责专题企划、企业动态与行业观察。内容坚持正版素材与事实核验，是品牌与社区沟通的主要窗口。</p>
+          <div class="maker-nums"><span>作品 <b>214</b></span><span>粉丝 <b>12.1 万</b></span></div>
+          <button class="maker-more" type="button" data-modal="authorModal" data-author="臻美内容部">查看作者简介</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 口碑评价（双列短评） ============ -->
+<section class="section alt" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">口碑评价 · 用户首选</span>
+      <h2>看完美容院特殊待服务视频，他们这样说</h2>
+      <p>以下评价来自站内真实评论与线下体验回访，经用户授权后整理呈现，未做删改。</p>
+    </div>
+
+    <div class="review-grid">
+      <article class="review-card quote">
+        <div class="stars">★★★★★</div>
+        <p>第一次看到把护理前沟通拍得这么细的视频。以前我做护理总不好意思说“这里有点疼”，看完才知道可以直接沟通，后来体验确实顺畅很多。</p>
+        <div class="review-who"><span class="dot" style="background:#a87bb5">林</span><div><span>林女士</span><em>上海 · 敏感肌用户</em></div></div>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>作为同行，我把小满那期沟通视频放进了新人培训。片段不长，但把“问什么、怎么问”讲得很清楚，比我们自己写手册省事。</p>
+        <div class="review-who"><span class="dot" style="background:#6d8fa8">周</span><div><span>周店长</span><em>杭州 · 门店经营者</em></div></div>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>画面很干净，没有夸张滤镜，也没有硬推产品。最喜欢护理结束后那张手写卡片，细节让人觉得被认真对待了。</p>
+        <div class="review-who"><span class="dot" style="background:#c98dc0">苏</span><div><span>苏同学</span><em>成都 · 大学生</em></div></div>
+      </article>
+      <article class="review-card quote">
+        <div class="stars">★★★★★</div>
+        <p>那期“顾客哭了”的护理我看两遍。护理师没有强行安慰，而是先暂停、给空间，这个处理很专业。情绪陪伴也需要边界。</p>
+        <div class="review-who"><span class="dot" style="background:#945aa6">何</span><div><span>何女士</span><em>北京 · 新手妈妈</em></div></div>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>希望以后能多一些不同城市门店的内容，现在选题集中在几个城市。整体质量很高，收藏夹里已经存了十几支。</p>
+        <div class="review-who"><span class="dot" style="background:#b07cc6">许</span><div><span>许先生</span><em>武汉 · 内容爱好者</em></div></div>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>护理师阿棠的拨筋视频我跟着练了几次，虽然手部力度还差得远，但至少知道方向了。希望出个慢速跟练版。</p>
+        <div class="review-who"><span class="dot" style="background:#8c5f9b">顾</span><div><span>顾小姐</span><em>南京 · 护肤爱好者</em></div></div>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>视频画质确实高清，品牌官网的整体排版也比一般内容站舒服。就是有些专业词汇第一次看不太懂，建议附名词解释。</p>
+        <div class="review-who"><span class="dot" style="background:#d9a95f">陈</span><div><span>陈先生</span><em>深圳 · 产品经理</em></div></div>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>很真实的一档内容。没有把美容院拍成宫殿，也没有刻意煽情，就是认认真真记录服务过程，这种克制反而更打动人。</p>
+        <div class="review-who"><span class="dot" style="background:#6d4a7a">白</span><div><span>白女士</span><em>西安 · 自由职业者</em></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 辅助区：企业动态 + 合作品牌 + FAQ ============ -->
+<section class="section" id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">企业动态 · 官方发布</span>
+      <h2>臻美持续运营中的品牌动态与合作生态</h2>
+      <p>官方网站同步发布品牌合作、内容更新与社区活动信息，所有动态均可追溯，接受用户监督。</p>
+    </div>
+
+    <div class="split-2">
+      <div>
+        <h3 style="font-size:19px;color:var(--plum-deep);margin-bottom:8px;">近期企业动态</h3>
+        <div class="news-list">
+          <div class="news-item">
+            <span class="news-date">11.28</span>
+            <div><h4>冬日屏障修护特辑上线，开放门店共创报名</h4><p>首批 12 家门店参与拍摄，报名通道在官网与社区同步开放。</p></div>
+          </div>
+          <div class="news-item">
+            <span class="news-date">11.19</span>
+            <div><h4>创作者拍摄规范 2.0 发布，强化隐私授权流程</h4><p>新增顾客出镜授权模板与存储指引，全部创作者可免费下载使用。</p></div>
+          </div>
+          <div class="news-item">
+            <span class="news-date">11.08</span>
+            <div><h4>臻美社区秋季投票结果：服务细节类内容最受关注</h4><p>社区共收集 3,200 余票，服务细节与沟通技巧位列前两位。</p></div>
+          </div>
+          <div class="news-item">
+            <span class="news-date">10.26</span>
+            <div><h4>“被认真对待的一小时”三集纪录片完结</h4><p>累计播放超过 42 万次，相关短评收录进品牌内容档案。</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="font-size:19px;color:var(--plum-deep);margin-bottom:8px;">合作品牌与伙伴</h3>
+        <div class="partner-grid">
+          <div class="partner">栖木日化实验室</div>
+          <div class="partner">南巷影像工坊</div>
+          <div class="partner">轻岚香氛</div>
+          <div class="partner">素问皮肤管理</div>
+          <div class="partner">三刻灯具</div>
+          <div class="partner">慢屿旅行</div>
+        </div>
+        <p style="font-size:13px;color:var(--muted);margin-top:16px;">合作以内容共创与拍摄支持为主，不涉及功效背书。品牌合作咨询请通过投稿入口提交。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">常见问题 · 值得信赖</span>
+      <h2>关于美容院特殊待服务与本站内容</h2>
+      <p>整理自社区高频提问，若仍有疑问，可通过页面底部联系方式反馈，我们会在两个工作日内回复。</p>
+    </div>
+
+    <div class="faq-wrap">
+      <details>
+        <summary>“美容院的特殊待服务”是官方项目名称吗？</summary>
+        <p>它是臻美内容生态中的一个长期选题方向，覆盖护理沟通、环境准备、手法细节与情绪陪伴等内容。我们将它作为专题与创作挑战持续运营，并非单次营销活动。</p>
+      </details>
+      <details>
+        <summary>视频里的护理流程可以直接照做吗？</summary>
+        <p>视频用于知识与经验分享，不构成医疗建议。每个人的肤况、敏感源与护理需求不同，建议先接受正规门店的面对面评估，再决定护理方案。</p>
+      </details>
+      <details>
+        <summary>如何投稿到臻美官网和视频社区？</summary>
+        <p>点击页头或页面底部的“投稿入口”，填写作品信息与拍摄说明即可。涉及顾客出镜的内容需补充授权文件，审核周期通常为 3 至 5 个工作日。</p>
+      </details>
+      <details>
+        <summary>创作者入驻需要什么资质？</summary>
+        <p>护理类创作者需提供相关职业资质或在职证明；影像类创作者需提供至少一支原创作品。平台会进行实名核验，并对内容标注专业领域。</p>
+      </details>
+      <details>
+        <summary>页面上的点赞和收藏会同步保存吗？</summary>
+        <p>当前版本在浏览器本地记录你的互动状态，刷新后仍会保留；跨设备同步功能正在开发中，后续会在企业动态中公布上线时间。</p>
+      </details>
+      <details>
+        <summary>视频素材可以转载或二创吗？</summary>
+        <p>站内视频均为原创或正版授权内容。个人学习用途可注明来源后引用短片段；商业用途需通过投稿入口提交授权申请，未经许可不得搬运。</p>
+      </details>
+      <details>
+        <summary>臻美是否提供线下护理服务？</summary>
+        <p>臻美以内容与品牌服务为主，合作门店会定期在官网公布。你可以关注企业动态或社区公告，了解所在城市的合作门店与体验活动。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 联系与投稿 CTA ============ -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>把你的护理故事，留给臻美视频社区</h2>
+        <p>无论是门店的一次特别接待，还是一段你想认真记录的手法，都欢迎上传。提交后会有编辑与你联系，一起把内容做得更清楚、更温暖。</p>
+      </div>
+      <div class="cta-actions">
+        <button class="btn btn-primary" type="button" data-modal="submitModal">立即投稿</button>
+        <button class="btn btn-ghost" type="button" data-modal="shareModal">分享官网</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S8 页脚 ============ -->
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">臻</span>
+          <strong>臻美 · ZHENMEI</strong>
+        </div>
+        <p>臻美官方网站，专注美容院线原创视频内容与创作者社区。我们以专业、正版、高清的精品内容，持续记录美容院里的特殊待服务，与用户和行业一同成长。</p>
+        <p>商务合作：brand@zhenmei.example　投稿咨询：creator@zhenmei.example</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#makers">创作者矩阵</a></li>
+          <li><a href="#reviews">口碑评价</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于臻美</h4>
+        <ul>
+          <li><a href="#insight">品牌与关键词解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与支持</h4>
+        <ul>
+          <li>服务时间：10:00 – 21:00</li>
+          <li>隐私与授权说明</li>
+          <li>内容审核规范</li>
+          <li>备案信息：示意备案号 000000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 臻美 ZHENMEI 官方网站 | 版权所有 | 持续运营中</span>
+      <span>本站内容为原创与正版授权，转载请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<!-- toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="shareTitle">分享臻美官网</h3>
+    <p>把「美容院的特殊待服务」专题分享给正在寻找护理灵感的朋友。</p>
+    <div class="act-row" style="margin-top:18px;">
+      <button class="act" type="button" data-share="微信">微信</button>
+      <button class="act" type="button" data-share="微博">微博</button>
+      <button class="act" type="button" data-share="QQ">QQ</button>
+      <button class="act" type="button" data-copy>复制链接</button>
+    </div>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写基本信息，编辑会尽快与你联系。涉及顾客出镜的内容需补充授权文件。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="subTitle">作品标题</label>
+        <input id="subTitle" name="title" type="text" placeholder="例如：护理前的十分钟沟通" required>
+      </div>
+      <div class="field">
+        <label for="subContact">联系方式</label>
+        <input id="subContact" name="contact" type="text" placeholder="微信号或邮箱" required>
+      </div>
+      <div class="field">
+        <label for="subDesc">作品说明</label>
+        <textarea id="subDesc" name="desc" placeholder="简要说明拍摄内容、门店与授权情况"></textarea>
+      </div>
+      <div class="act-row" style="margin-top:18px;">
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+        <button class="btn btn-ghost" type="button" data-close>稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭">✕</button>
+    <h3 id="authorTitle">创作者简介</h3>
+    <p id="authorBody">加载中…</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var suggestions = ['面部拨筋','屏障修护','沟通话术','情绪陪伴','肩颈舒缓','门店纪实'];
+  if (searchForm && searchInput && searchHint) {
+    searchInput.addEventListener('input', function(){
+      var v = searchInput.value.trim();
+      if (!v) { searchHint.style.display = 'none'; return; }
+      var hit = suggestions.filter(function(s){ return s.indexOf(v) > -1; });
+      if (hit.length) {
+        searchHint.textContent = '站内相关内容：' + hit.join('、');
+      } else {
+        searchHint.textContent = '暂无精确匹配，按“' + v + '”为你搜索全部视频';
+      }
+      searchHint.style.display = 'block';
+    });
+    searchForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = searchInput.value.trim();
+      if (!v) { toast('请输入要搜索的内容'); searchInput.focus(); return; }
+      toast('已为你筛选与「' + v + '」相关的内容');
+      searchHint.style.display = 'none';
+      var target = document.getElementById('hot');
+      if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+    document.addEventListener('click', function(e){
+      if (!searchForm.contains(e.target) && !searchHint.contains(e.target)) {
+        searchHint.style.display = 'none';
+      }
+    });
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if (likeBtn) {
+      var counter = likeBtn.querySelector('[data-like-count]');
+      if (counter) {
+        var n = parseInt(counter.textContent.replace(/[^\d]/g,''), 10) || 0;
+        if (!likeBtn.classList.contains('on')) {
+          likeBtn.classList.add('on');
+          counter.textContent = (n + 1).toLocaleString('en-US');
+          toast('感谢你的点赞');
+        } else {
+          likeBtn.classList.remove('on');
+          counter.textContent = Math.max(0, n - 1).toLocaleString('en-US');
+          toast('已取消点赞');
+        }
+      } else {
+        likeBtn.classList.toggle('on');
+        toast(likeBtn.classList.contains('on') ? '感谢你的点赞' : '已取消点赞');
+      }
+      return;
+    }
+
+    var favBtn = e.target.closest('[data-fav]');
+    if (favBtn) {
+      favBtn.classList.toggle('on');
+      var isOn = favBtn.classList.contains('on');
+      favBtn.textContent = isOn ? '♥ 已收藏' : '♡ 收藏';
+      toast(isOn ? '已加入灵感收藏夹' : '已取消收藏');
+      return;
+    }
+
+    /* ---------- 复制链接 ---------- */
+    var copyBtn = e.target.closest('[data-copy]');
+    if (copyBtn) {
+      var url = window.location.href;
+      var done = function(){ toast('链接已复制，可粘贴分享'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+      } else {
+        fallbackCopy(url, done);
+      }
+      return;
+    }
+
+    /* ---------- 分享提示 ---------- */
+    var shareBtn = e.target.closest('[data-share]');
+    if (shareBtn) {
+      toast('已生成「' + shareBtn.getAttribute('data-share') + '」分享卡片');
+      return;
+    }
+
+    /* ---------- 弹窗打开 ---------- */
+    var openBtn = e.target.closest('[data-modal]');
+    if (openBtn) {
+      var id = openBtn.getAttribute('data-modal');
+      if (id === 'authorModal') {
+        var who = openBtn.getAttribute('data-author') || '创作者';
+        var body = document.getElementById('authorBody');
+        var ttl = document.getElementById('authorTitle');
+        if (ttl) ttl.textContent = who + ' · 创作者简介';
+        if (body) {
+          body.textContent = who + ' 是臻美社区中持续产出院线护理与美容院特殊待服务内容的创作者。其作品以真实记录、专业拆解和温和叙事见长，内容经过平台核验，保持稳定更新。你可以通过视频页面关注该创作者，获取最新作品与社区动态。';
+        }
+      }
+      var modal = document.getElementById(id);
+      if (modal) { modal.classList.add('show'); document.body.style.overflow = 'hidden'; }
+      return;
+    }
+
+    /* ---------- 弹窗关闭 ---------- */
+    var closeBtn = e.target.closest('[data-close]');
+    if (closeBtn) {
+      var mask = closeBtn.closest('.modal-mask');
+      if (mask) { mask.classList.remove('show'); document.body.style.overflow = ''; }
+      return;
+    }
+    if (e.target.classList && e.target.classList.contains('modal-mask')) {
+      e.target.classList.remove('show');
+      document.body.style.overflow = '';
+    }
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); }
+    catch (err) { toast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 投稿表单 ---------- */
+  var submitForm = document.getElementById('submitForm');
+  if (submitForm) {
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var title = document.getElementById('subTitle').value.trim();
+      if (!title) { toast('请填写作品标题'); return; }
+      toast('投稿已提交，编辑将在 3 个工作日内联系');
+      submitForm.reset();
+      var mask = document.getElementById('submitModal');
+      if (mask) { mask.classList.remove('show'); document.body.style.overflow = ''; }
+    });
+  }
+
+  /* ---------- ESC 关闭弹窗 ---------- */
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){
+        m.classList.remove('show');
+      });
+      document.body.style.overflow = '';
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function(){
+      if (window.scrollY > 620) toTop.classList.add('show');
+      else toTop.classList.remove('show');
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 数据数字滚动（可选，轻量） ---------- */
+  var counters = document.querySelectorAll('[data-count]');
+  if (counters.length && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        var el = en.target;
+        var target = parseInt(el.getAttribute('data-count'), 10);
+        if (!target || el.dataset.done) return;
+        el.dataset.done = '1';
+        var small = el.querySelector('small');
+        var suffix = small ? small.outerHTML : '';
+        var start = 0, dur = 900, t0 = null;
+        function step(ts){
+          if (!t0) t0 = ts;
+          var p = Math.min(1, (ts - t0) / dur);
+          var val = Math.round(start + (target - start) * (1 - Math.pow(1 - p, 3)));
+          el.innerHTML = val.toLocaleString('en-US') + suffix;
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+        io.unobserve(el);
+      });
+    }, {threshold:.4});
+    counters.forEach(function(c){ io.observe(c); });
+  }
+
+})();
+</script>
+</body>
+          </html>
